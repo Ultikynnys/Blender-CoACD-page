@@ -28,3 +28,6 @@
     * Fixed addon registration during Blender readonly startup state
     * Restored full updater logging
 
+>## 2.0.22 - FBX exporter upgrade 1/1/2027
+    * Finally fixed the FBX exporter to handle shapekeys and multiple armatures with multiple objects correctly.
+
